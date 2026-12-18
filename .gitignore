@@ -1,0 +1,11 @@
+.env
+*.env
+!.env.exemplo
+credenciais/
+*.sessao_*/
+creds.json
+*.json
+!package.json
+logs.txt
+node_modules/
+__pycache__/

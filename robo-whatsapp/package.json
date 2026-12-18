@@ -1,0 +1,19 @@
+{
+  "name": "robo-ofertas-whatsapp",
+  "version": "2.0.0",
+  "description": "Robô leve que posta ofertas de afiliado no grupo do WhatsApp (Baileys)",
+  "type": "commonjs",
+  "main": "enviar.js",
+  "scripts": {
+    "grupos": "node enviar.js --grupos",
+    "teste": "node enviar.js --teste",
+    "enviar": "node enviar.js",
+    "todas": "node enviar.js --todas"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "pino": "^9.0.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
